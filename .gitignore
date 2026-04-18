@@ -1,0 +1,9 @@
+build/
+.vs/
+*.dll
+*.lib
+*.exp
+*.pdb
+*.obj
+vendor/imgui/
+vendor/minhook/
